@@ -465,7 +465,7 @@ def main() -> int:
     model = (
         os.environ.get("MINIMAX_MODEL", "").strip()
         or env.get("MINIMAX_MODEL", "").strip()
-        or "MiniMax-M3"
+        or "MiniMax-M4"
     )
     if helper == "macro":
         prompt, shape_ok = _prompt_macro(rnd, note, prev), _looks_like_macro
